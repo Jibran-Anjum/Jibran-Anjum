@@ -48,19 +48,19 @@ I'm a **Software Engineering Graduate, Systems/Security Enthusiast, and Unity De
 
 ### 💼 Experience & Internships
 
-* **AI Intern** — *AI Innovation Hub, KPITB* (July 2026 – August 2026)[cite: 10]
-* **Cybersecurity Intern** — *Networkwalks Technologies* (September 2026 – October 2026)[cite: 11]
-* **Computer Vision & Tracking Intern** — *FocusedGaze* (July 2026 – August 2026)[cite: 1]
+* **AI Intern** — *AI Innovation Hub, KPITB* (July 2026 – August 2026)
+* **Cybersecurity Intern** — *Networkwalks Technologies* (September 2026 – October 2026)
+* **Computer Vision & Tracking Intern** — *FocusedGaze* (July 2026 – August 2026)
 
 ---
 
 ### 📜 Certifications
 
-* **PCEP™ – Certified Entry-Level Python Programmer** — *OpenEDG Python Institute* (Dec 2024)[cite: 3]
-* **Introduction to Cybersecurity Essentials** — *IBM / Coursera* (Jan 2025)[cite: 4]
-* **Getting Started with Cisco Packet Tracer** — *Cisco Networking Academy* (Nov 2026)[cite: 9]
-* **Linux: Introduction to Shell Scripting for DevOps** — *Coursera Project Network* (Dec 2024)[cite: 5]
-* **C++ Specialization Courses** (Selection/Iteration, Basic Structures, Object Basics) — *Codio / Coursera* (Jan–Mar 2025)[cite: 6, 7, 8]
+* **PCEP™ – Certified Entry-Level Python Programmer** — *OpenEDG Python Institute* (Dec 2024)
+* **Introduction to Cybersecurity Essentials** — *IBM / Coursera* (Jan 2025)
+* **Getting Started with Cisco Packet Tracer** — *Cisco Networking Academy* (Nov 2026)
+* **Linux: Introduction to Shell Scripting for DevOps** — *Coursera Project Network* (Dec 2024)
+* **C++ Specialization Courses** (Selection/Iteration, Basic Structures, Object Basics) — *Codio / Coursera* (Jan–Mar 2025)
 
 ---
 
